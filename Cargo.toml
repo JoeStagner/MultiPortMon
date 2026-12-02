@@ -1,0 +1,16 @@
+[package]
+name = "MultiPortMon"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "multiportmon"
+
+[dependencies]
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+eframe = { version = "0.31", features = ["persistence"] }
+serde = { version = "1", features = ["derive"] }
+url = "2"
+
+[build-dependencies]
+winresource = "0.1"
